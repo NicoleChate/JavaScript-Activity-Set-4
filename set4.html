@@ -1,0 +1,109 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+        //Part 1: Declaring Function
+    function welcomeLibrary() {
+        console.log("Welcome to the Library!");
+    }
+    
+     function booksInShelf() {
+        let fiction = 10;
+        let nonFiction = 7;
+        let sum = fiction + nonFiction;
+        console.log("Total books in shelf: ",sum);
+     }
+     welcomeLibrary();
+     booksInShelf();
+
+     //Part 2: Function Parameters and Arguments
+     console.log("Part 2: Function and Arguments");
+
+     function borrowBook(title = "Untitled Book",days) {
+        console.log("Borrowed " + title + " for " + days + " days.");
+
+     }
+
+     borrowBook("I love you since 1892" , 20);
+     borrowBook("Avenues of the diamond" , 10);
+     borrowBook("Golden Scenery" , 30);
+     borrowBook();
+     
+    //Part 3: Returning Values
+    console.log("Part 3: Returning Values");
+
+    function lateFee(daysLate) {
+        return daysLate  * daysLate;
+    }
+    
+    let Fee = lateFee(5);
+    console.log("Late Fee: " + Fee);
+
+
+    function isOverdue(daysBorrowed) {
+        //that returns true if daysBorrowed > 14, false otherwise.
+        if(daysBorrowed > 14) {
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+
+    let isFalse = isOverdue(10);
+    let isTrue =  isOverdue(20);
+
+    console.log("Is 10 days overdue?", isFalse);
+    console.log("Is 20 days overdue?", isTrue);
+  
+    //PART 4: Function Invocation
+
+    console.log("Part 4: Function Invocation");
+
+    function multiplyPages(pagesPerDay, days) {
+        return pagesPerDay * days;
+    }
+
+    function readingProgress(pagesPerDay, days) {
+        let total = multiplyPages(pagesPerDay, days);
+        let totalPage = total + 15;
+        return totalPage;
+    }
+    
+    console.log("Reading Progress: " ,readingProgress(30,5))
+
+    //Part 5: Scope Practice
+    console.log("Part 5: Scope Practice");
+    
+    let libraryName = "City Library";
+
+    function printLibrary() {
+        console.log("Library:" , libraryName);
+        let localvariablesection = "History";
+        console.log("Section: ", localvariablesection);
+    }
+
+    printLibrary();
+
+    //console.log(localvariablesection);
+
+    //Part 6: Variable Hoisting
+    console.log("Part 6: Variable Hoisting");
+
+    console.log(bookTitle);
+    var bookTitle = "Minamahal";
+    console.log("Book Title: ",bookTitle);
+        
+    
+       
+        </script>
+        
+  </body>
+  </html>
+
+   
